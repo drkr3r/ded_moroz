@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+.idea/
+__pycache__/
+*.pyc
+ded-moroz.json
+ded-moroz-*.json
+*.pem
+*.key
+*service-account*.json
+credentials*.json
+publish-github.cmd

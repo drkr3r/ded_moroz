@@ -1,0 +1,51 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" preserveAspectRatio="none">
+<style>
+@media(prefers-reduced-motion:no-preference){
+[href="#star"]{animation:shine 3s ease-in-out infinite alternate}
+[x="460"]{animation-delay:-2s}
+[x="548"]{animation-delay:-1s}
+.windows{animation:glow 4s infinite alternate}
+.smoke{animation:rise 5s infinite ease-out}
+.sleigh{animation:fly 26s linear infinite}
+}
+@keyframes shine{to{opacity:.28}}
+@keyframes glow{to{fill:#fff0ab;filter:drop-shadow(0 0 4px #ffbd52)}}
+@keyframes rise{from{opacity:0}30%{opacity:.6}to{opacity:0;transform:translate(24px,-42px)}}
+@keyframes fly{0%,100%{transform:translate(-130px,80px)}32%,99.99%{transform:translate(680px,12px)}}
+</style><defs>
+<linearGradient id="snow" x2="0" y2="1"><stop stop-color="#fff9ee"/><stop offset="1" stop-color="#a8c7d9"/></linearGradient>
+<radialGradient id="fruit" cx=".35" cy=".24" r=".75"><stop stop-color="#ffbf47"/><stop offset=".76" stop-color="#f58021"/><stop offset="1" stop-color="#c94615"/></radialGradient>
+<g id="tree"><path fill="#123d49" d="M0 0L-24 58l12-4-25 50 17-6-27 56H47L20 98l17 6-25-50 12 4Z"/><path fill="url(#snow)" d="M0 0L-24 58l20-15 18 7ZM-12 54l-25 50 23-19 29 7ZM-20 98l-27 56 35-26 35 13Z"/></g>
+<g id="home">
+<path fill="#723737" d="M92 4v-24h16V4Z"/>
+<path class="smoke" fill="none" stroke="#edf6ff" stroke-width="8" opacity=".35" stroke-linecap="round" d="M100-25q-8-10 5-18t8-15"/><path fill="#a24a3b" d="M0 50L48 4l46 46v60H0Z"/><path fill="#783735" d="M94 50h62v60H94Z"/><path fill="url(#snow)" d="M-12 54L39 0h80l50 54H90L45 13 0 59Z"/><path class="windows" fill="#ffc76c" d="M14 62h20v24H14zM51 62h19v24H51zM38 31h12v14H38zM108 68h14v18h-14zM134 68h14v18h-14z"/></g>
+<path id="star" fill="#ffdf92" d="M0-15Q1 0 11 0Q1 1 0 15Q-1 1-11 0Q-1-1 0-15"/>
+<g id="twig" stroke="#226054" stroke-width="4" stroke-linecap="round"><path d="M0 0h95M5 0l24-22M14 0l30-26M25 0l30-22M36 0l33-24M50 0l32-18M65 0l30-12M5 0l28 22M20 0l30 25M36 0l27 21M48 0l33 18M66 0l27 12"/></g>
+</defs>
+<circle cx="105" cy="71" r="37" fill="#ffedba"/>
+<use href="#star" x="195" y="52"/><use href="#star" x="460" y="92"/><use href="#star" x="548" y="34"/>
+<g class="sleigh" transform="translate(-130 80)" fill="#112a43">
+<path d="M0 0h36l7-7q3 19-16 19H9ZM6-2q3-24 14-10l4 10M22-1v-13l9-10 6 12-6 2 6 9"/>
+<circle cx="30" cy="-14" r="6"/>
+<path stroke="#112a43" stroke-width="3" fill="none" d="M2 16h40q8 0 8-7M15 10v6m16-6v6M41 0Q54 3 70-12M70-10l-10 10-13 3m29-12-5 12m14-15 9 10 10-2m-13-19-6-10m7 9 4-10"/>
+<path d="M58-21q10 6 26 2l7-10 11 6-7 3-6 13-27 1Z"/>
+</g><path fill="#83a6bf" d="M0 176Q190 80 385 171T640 102V440H0"/>
+<use href="#tree" transform="translate(200 80) scale(.8)"/><use href="#tree" transform="translate(425 110) scale(.65)"/>
+<use href="#home" transform="translate(238 97) scale(.94)"/><use href="#home" transform="translate(105 151) scale(.67)"/><use href="#home" transform="translate(448 130) scale(.72)"/>
+<path fill="url(#snow)" d="M0 190Q180 242 380 191T640 220V440H0"/>
+<use href="#tree" transform="translate(48 40) scale(1.6)"/><use href="#tree" transform="translate(588 27) scale(1.65)"/>
+<use href="#tree" transform="translate(523 144) scale(.93)"/><use href="#tree" transform="translate(99 141) scale(1.05)"/>
+<path fill="url(#snow)" d="M0 257Q145 274 320 295T640 231V440H0"/>
+<ellipse cx="327" cy="391" rx="211" ry="27" fill="#486584" opacity=".28"/>
+<g transform="translate(162 243) rotate(-8)">
+<rect width="302" height="174" rx="4" fill="#ead1a0"/>
+<path d="M0 174L151 58 302 174" fill="#fff0cf" stroke="#d4b68c"/>
+<path d="M0 0L144 112Q151 118 159 112L302 0" fill="#fffae7" stroke="#d4b68c"/>
+<circle cx="151" cy="104" r="26" fill="#9c2432"/><circle cx="151" cy="103" r="21" fill="#bb3340" stroke="#e07363" stroke-width="2"/>
+<text x="151" y="114" text-anchor="middle" fill="#ffe5ae" font-size="31">❄</text></g>
+<g transform="translate(0 421)"><use href="#twig" transform="rotate(-43) scale(1.65)"/><use href="#twig" transform="rotate(-12) scale(1.9)"/><use href="#twig" transform="rotate(-73) scale(1.35)"/></g>
+<ellipse cx="492" cy="351" rx="62" ry="56" fill="url(#fruit)"/>
+<path fill="#255947" d="M488 301q-52-52-94-16 32 30 94 16 28-55 71-45-18 40-71 45"/>
+<use href="#star" x="128" y="268"/><use href="#star" x="579" y="324"/>
+</svg>
+

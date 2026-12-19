@@ -1,0 +1,80 @@
+﻿*{box-sizing:border-box}
+body{margin:0;display:grid;grid-template-columns:46% 54%;background:#f2eada;color:#173451;font:16px/1.45 system-ui,sans-serif}
+header{height:100vh;position:sticky;top:0;overflow:hidden;text-align:center;background:radial-gradient(ellipse at bottom,#537c98,#153d62 58%,#102945);color:#fff4db}
+header:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff9 1px,transparent 1.7px) 12px 0/107px 139px,radial-gradient(circle,#ffe9bf 1px,transparent 2px) 0 0/189px 117px}
+.intro{position:relative;z-index:1;padding:8vh 12px 0}
+h1,h2{font-family:"PT Serif",Georgia,serif;font-weight:normal;letter-spacing:-.035em;margin:0;line-height:1.04}
+h1{font-size:min(5.3vw,8.5vh)}
+header p{font-size:clamp(16px,1.3vw,22px);margin:2.6vh 0 3vh;color:#f4f6fb}
+header img{position:absolute;bottom:0;left:0;width:100%;height:54%;object-fit:fill}
+a,button{cursor:pointer;color:inherit;font:inherit}
+a,[type=submit]{display:inline-block;background:#ad2940;color:white;border:0;text-decoration:none;padding:15px 26px;border-radius:8px;font-weight:600;box-shadow:0 3px 0 #781e30}
+a span{margin-left:14px}
+a:hover,[type=submit]:hover{background:#912039}
+main{padding:4vw 3.5vw}
+form{margin:auto;max-width:680px;background:#fffcf3;padding:clamp(24px,3.5vw,60px);box-shadow:0 6px 34px #66492720;position:relative;outline:none}
+form:before{content:"";position:absolute;inset:0 0 auto;height:8px;background:repeating-linear-gradient(120deg,#ad3946 0 16px,transparent 16px 27px,#325676 27px 43px,transparent 43px 54px)}
+.address{display:flex;align-items:center;justify-content:space-between;font:italic 18px/1.7 Georgia,serif;color:#556774}
+.address strong{color:#224c48;font-weight:400;border-bottom:1px dotted}
+.seal,i{display:grid;place-items:center;background:#d6e7ea;color:#204e73;font:38px Georgia;width:62px;height:70px;outline:1px solid #fff;outline-offset:-6px;mask:radial-gradient(circle at 3px 3px,transparent 2px,#000 2.5px) -3px -3px/10px 10px}
+.seal{transform:rotate(9deg)}
+h2{font-size:clamp(30px,2.7vw,42px);margin:32px 0 12px}
+small,.notice{display:block;color:#546472;font-size:14px;font-weight:400;margin-top:5px}
+b{color:#ac223b}
+label,legend{font-weight:600;display:block;margin-top:23px}
+input,textarea{display:block;font:400 16px/1.5 system-ui;width:100%;background:#fffef9;color:inherit;padding:12px;border:1px solid #c8c6b8;border-radius:6px;margin-top:9px;resize:vertical}
+::placeholder{color:#68747b}
+:focus-visible{outline:3px solid #c88221;outline-offset:3px}
+fieldset{padding:0;margin:25px 0;border:none;display:flex;gap:4%;min-width:0}
+fieldset button{background:none;border:none;padding:10px 0;font-size:14px}
+i{margin:0 auto 6px;background:#f6dbaf}
+button:nth-of-type(2) i{background:#d6e7ea}
+button:last-child i{background:#d7e4d3}
+[aria-pressed=true]{color:#a32239;box-shadow:0 3px;font-weight:bold}
+[type=submit]{width:100%;padding-inline:10px}
+.notice,[role=status]{text-align:center}
+[role=status] strong{display:inline-block;margin-top:32px;border:4px double;padding:6px 16px;color:#226157;transform:rotate(-5deg);animation:stamp .28s}
+@keyframes stamp{from{opacity:0;transform:scale(1.4)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){[role=status] strong{animation:none}}
+@media(max-width:800px),(max-height:550px){
+body{display:block}
+header{position:relative;height:400px}
+.intro{padding-top:25px}
+h1{font-size:clamp(32px,9vw,44px)}
+header p{font-size:15px;margin:12px 0}
+header img{height:185px;object-fit:cover;object-position:center 65%}
+a{padding:10px 18px}
+main{padding:0}
+form{padding:28px 5vw}
+.address{font-size:16px}
+h2{margin-top:22px}
+fieldset{justify-content:space-between;gap:0}
+fieldset button{font-size:13px}
+}
+.snow{position:absolute;top:-6px;background:white;opacity:.65;aspect-ratio:1;border-radius:50%;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{top:102%;transform:translateX(26px)}}
+form,dialog section{background-color:#fffcf3;background-image:url("grain.svg")}
+input,textarea,.script{font:19px/1.5 "Segoe Script","Bradley Hand","Comic Sans MS",cursive;color:#204766}
+::placeholder{font:16px system-ui}
+.script{text-align:right;overflow-wrap:anywhere;color:#22594e}
+.signature:empty{display:none}
+body:has(dialog[open]){overflow:hidden}
+dialog{background:transparent;border:none;padding:0;width:min(92vw,460px);color:inherit;text-align:center;overflow-wrap:anywhere}
+dialog::backdrop{background:#091e36a8}
+dialog section{padding:32px 24px;border-top:6px solid #aa263c}
+dialog button{background:#a9253b;border:0;border-radius:7px;padding:12px 20px;color:white}
+dialog:has(.parcel:not([hidden])){overflow:visible}
+.parcel{position:relative;width:220px;height:138px;margin:auto;background:#d7ac74;animation:flight 3.25s both;filter:drop-shadow(0 10px 12px #11294160)}
+.parcel div{position:absolute;inset:0}
+.parcel .sheet{inset:6px 12px;background:repeating-linear-gradient(#fffdf4 0 16px,#ccdce2 16px 17px);animation:fold 1.2s both;transform-origin:bottom}
+.sheet:before{content:"";position:absolute;inset:0;background:inherit;transform-origin:top;animation:crease .8s both}
+.pocket{background:linear-gradient(32deg,#f6dfb4 49%,#ffedcb 50%);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
+.flap{background:#fff1cf;clip-path:polygon(0 0,100% 0,50% 61%);transform-origin:top;animation:shut .55s 1.16s both}
+.parcel .wax{inset:58px auto auto 88px;width:44px;line-height:38px;border:3px double #ffae83;border-radius:50%;background:#a52434;color:#ffe4b2;font-size:26px;animation:press .38s 1.73s both}
+@keyframes fold{0%,60%{transform:translateY(-65px)}}
+@keyframes crease{from{transform:perspective(500px) rotateX(-180deg)}}
+@keyframes shut{from{transform:perspective(500px) rotateX(180deg)}}
+@keyframes press{from{opacity:0;transform:scale(2)}75%{transform:scale(.85)}}
+@keyframes flight{0%,68%{transform:none}80%{transform:translateY(-45px) rotate(-12deg)}100%{transform:translate(var(--dx),var(--dy)) scale(.04);opacity:0}}
+@media(prefers-reduced-motion:reduce){.snow,.parcel{display:none}}

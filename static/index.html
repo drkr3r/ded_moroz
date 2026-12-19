@@ -1,0 +1,53 @@
+﻿<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодняя почта Деда Мороза</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="letter.js"></script>
+<header>
+<div class="intro">
+<h1>Новогодняя<br>почта Деда Мороза</h1>
+<p>Вспомни, чем запомнился этот год,<br>и загадай желание к Новому году.</p>
+<a href="#letter">Написать письмо <span aria-hidden="true">↓</span></a>
+</div>
+<img src="winter.svg" alt="">
+</header>
+<main>
+<form id="letter" tabindex="-1" autocomplete="off">
+<div class="address"><div>Куда &nbsp; <strong>Великий Устюг</strong><br>Кому &nbsp; <strong>Деду Морозу</strong></div><div class="seal" aria-hidden="true">❄</div></div>
+<h2>Здравствуй, Дедушка Мороз!</h2>
+<small><b>*</b> Обязательные поля</small>
+<label>Как тебя подписать? <b>*</b>
+<input required maxlength="80" placeholder="Твоё имя" autocomplete="given-name"></label>
+<label>Каким добрым делом ты гордишься?
+<textarea maxlength="1000" placeholder="В этом году я…"></textarea></label>
+<label>Где немного нахулиганили?
+<textarea maxlength="1000" placeholder="Последний мандарин тоже считается"></textarea></label>
+<label>Что положить под ёлку? <b>*</b>
+<small>Если хочешь, добавь пару вариантов, размер, цвет или ссылку.</small>
+<textarea required maxlength="1500" placeholder="Мечтаю о…"></textarea></label>
+<label>А если в мешке такого не найдётся?
+<textarea maxlength="700" placeholder="Запасной вариант"></textarea></label>
+<fieldset><legend>Выбери почтовую марку</legend>
+<button type="button" aria-pressed="false"><i>🍊</i>Мандарин</button>
+<button type="button" aria-pressed="false"><i>❄</i>Снежинка</button>
+<button type="button" aria-pressed="false"><i>🧤</i>Варежка</button>
+</fieldset><p class="script signature"></p>
+<div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
+<p class="notice" role="status">Проверяем связь с почтой…</p>
+<button type="submit" disabled>Отправить в Великий Устюг</button>
+
+</form>
+</main>
+<dialog aria-label="Новогодняя почта">
+<div class="parcel" aria-hidden="true"><div class="sheet"></div><div class="pocket"></div><div class="flap"></div><div class="wax">❄</div></div>
+<section hidden>
+<small></small>
+<h2></h2>
+<p>Пусть под ёлкой тебя ждёт именно то, о чём мечтаешь. А за последний мандарин не переживай — я оставил его тебе!</p>
+<p class="script">С любовью, Дед Мороз</p>
+<button type="button">Вернуться к письму</button>
+</section>
+</dialog></html>
+
